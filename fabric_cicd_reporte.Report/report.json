@@ -36,12 +36,12 @@
           "z": 0.00
         },
         {
-          "config": "{\"name\":\"1c8766796fd18d417d37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":83.31360946745563,\"z\":1,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "config": "{\"name\":\"1c8766796fd18d417d37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":47.33727810650888,\"z\":1,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
           "filters": "[]",
           "height": 195.03,
           "width": 503.67,
           "x": 662.72,
-          "y": 83.31,
+          "y": 47.34,
           "z": 1.00
         },
         {
@@ -52,6 +52,15 @@
           "x": 662.72,
           "y": 484.73,
           "z": 2.00
+        },
+        {
+          "config": "{\"name\":\"fb0ec817b7bb4f19e41d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":263.1952662721894,\"z\":3,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 195.03,
+          "width": 503.67,
+          "x": 640.00,
+          "y": 263.20,
+          "z": 3.00
         }
       ],
       "width": 1280.00
