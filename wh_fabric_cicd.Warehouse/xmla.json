@@ -1,0 +1,241 @@
+{
+  "name": "{{Dataset_Name}}",
+  "compatibilityLevel": 1604,
+  "model": {
+    "name": "{{Dataset_Name}}",
+    "culture": "en-US",
+    "collation": "Latin1_General_100_BIN2_UTF8",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "squirrel_data",
+        "sourceLineageTag": "[dbo].[squirrel_data]",
+        "columns": [
+          {
+            "name": "Area_Name",
+            "dataType": "string",
+            "sourceColumn": "Area_Name",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Area_Name",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Area_ID",
+            "dataType": "string",
+            "sourceColumn": "Area_ID",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Area_ID",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Park_Name",
+            "dataType": "string",
+            "sourceColumn": "Park_Name",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Park_Name",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Park_ID",
+            "dataType": "int64",
+            "sourceColumn": "Park_ID",
+            "formatString": "0",
+            "sourceProviderType": "bigint",
+            "sourceLineageTag": "Park_ID",
+            "summarizeBy": "sum",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Squirrel_ID",
+            "dataType": "string",
+            "sourceColumn": "Squirrel_ID",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Squirrel_ID",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Primary_Fur_Color",
+            "dataType": "string",
+            "sourceColumn": "Primary_Fur_Color",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Primary_Fur_Color",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Highlights_in_Fur_Color",
+            "dataType": "string",
+            "sourceColumn": "Highlights_in_Fur_Color",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Highlights_in_Fur_Color",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Color_Notes",
+            "dataType": "string",
+            "sourceColumn": "Color_Notes",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Color_Notes",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Location",
+            "dataType": "string",
+            "sourceColumn": "Location",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Location",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Specific_Location",
+            "dataType": "string",
+            "sourceColumn": "Specific_Location",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Specific_Location",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Activities",
+            "dataType": "string",
+            "sourceColumn": "Activities",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Activities",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Interactions_with_Humans",
+            "dataType": "string",
+            "sourceColumn": "Interactions_with_Humans",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Interactions_with_Humans",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Other_Notes_or_Observations",
+            "dataType": "string",
+            "sourceColumn": "Other_Notes_or_Observations",
+            "sourceProviderType": "varchar",
+            "sourceLineageTag": "Other_Notes_or_Observations",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "{{Partition_Name}}",
+            "mode": "directLake",
+            "source": {
+              "type": "entity",
+              "entityName": "squirrel_data",
+              "expressionSource": "DatabaseQuery",
+              "schemaName": "dbo"
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "IsTableInBiModel",
+            "value": "False"
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DatabaseQuery",
+        "kind": "m",
+        "expression": "let\n    database = {{TDS_Endpoint}}\nin\n    database\n"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "SourceLineageTagType",
+        "value": "DatabaseFullyQualifiedName"
+      }
+    ]
+  }
+}
