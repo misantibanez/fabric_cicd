@@ -36,13 +36,22 @@
           "z": 0.00
         },
         {
-          "config": "{\"name\":\"1c8766796fd18d417d37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":244.2603550295858,\"z\":1,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "config": "{\"name\":\"1c8766796fd18d417d37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":83.31360946745563,\"z\":1,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
           "filters": "[]",
           "height": 195.03,
           "width": 503.67,
           "x": 662.72,
-          "y": 244.26,
+          "y": 83.31,
           "z": 1.00
+        },
+        {
+          "config": "{\"name\":\"1d6819b05cf1ad5e7c72\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":484.7337278106509,\"z\":2,\"width\":405.207100591716,\"height\":149.58579881656806,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}],\"Category\":[{\"queryRef\":\"SalesLT Product.Color\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT Product\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"Color\"},\"Name\":\"SalesLT Product.Color\",\"NativeReferenceName\":\"Color\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 149.59,
+          "width": 405.21,
+          "x": 662.72,
+          "y": 484.73,
+          "z": 2.00
         }
       ],
       "width": 1280.00
