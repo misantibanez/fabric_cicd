@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "fabric_cicd_reporte"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3e08dbfd-1cc6-8950-42b6-0636ce7b59f0"
+  }
+}

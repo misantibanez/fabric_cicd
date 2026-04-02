@@ -1,0 +1,233 @@
+table 'SalesLT SalesOrderHeader'
+	lineageTag: 31bfabaf-9ba0-430c-879c-0daff741b457
+
+	column SalesOrderID
+		dataType: int64
+		formatString: 0
+		lineageTag: f94a5480-53ff-43fd-a977-b27ad7f11337
+		summarizeBy: none
+		sourceColumn: SalesOrderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column RevisionNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: e20abba9-8bf3-4f19-a5d7-3fe44f9bc711
+		summarizeBy: sum
+		sourceColumn: RevisionNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e699f4e8-5a47-4484-ac72-76fc4b61f3dd
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		variation Variation
+			isDefault
+			relationship: feefdd86-81df-42a9-bdcc-82706a086972
+			defaultHierarchy: LocalDateTable_7d62d8ef-215d-4f53-9748-c97453d6dcc9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column DueDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2ff34f09-cee4-40de-b1ef-c1f34a154136
+		summarizeBy: none
+		sourceColumn: DueDate
+
+		variation Variation
+			isDefault
+			relationship: dc93b058-9cea-4dde-8233-399e4ebef2fc
+			defaultHierarchy: LocalDateTable_ff61db3c-423c-49bd-a03f-cc8b3156bae2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShipDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cc0947c7-05f5-4a0f-ac4d-e07f99084a92
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		variation Variation
+			isDefault
+			relationship: 4e411cbc-48da-4ec8-9093-4f028fcb7593
+			defaultHierarchy: LocalDateTable_71cd4c52-7da1-470b-a7ad-43cc17a56f12.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: int64
+		formatString: 0
+		lineageTag: 9040b235-01b1-4c04-8f05-fa9f006eb679
+		summarizeBy: sum
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column OnlineOrderFlag
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 29c974e2-bae0-4bdf-bb09-013fd7ca6db0
+		summarizeBy: none
+		sourceColumn: OnlineOrderFlag
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesOrderNumber
+		dataType: string
+		lineageTag: 3d1f2262-b74f-43cb-864b-9676a4ea2a78
+		summarizeBy: none
+		sourceColumn: SalesOrderNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column PurchaseOrderNumber
+		dataType: string
+		lineageTag: 4451311a-4512-47a4-a4ea-87ef9f49c77e
+		summarizeBy: none
+		sourceColumn: PurchaseOrderNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountNumber
+		dataType: string
+		lineageTag: 8c12a6b8-e6ae-4189-a369-dc03d48a9cd8
+		summarizeBy: none
+		sourceColumn: AccountNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: cadbc1e2-1c14-4652-98ca-5ff959a8f741
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShipToAddressID
+		dataType: int64
+		formatString: 0
+		lineageTag: 225640d4-1c31-4f0d-b32a-500c83ed57fa
+		summarizeBy: count
+		sourceColumn: ShipToAddressID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillToAddressID
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a786f22-5a77-4a71-ba48-bdb9bef7b031
+		summarizeBy: count
+		sourceColumn: BillToAddressID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShipMethod
+		dataType: string
+		lineageTag: d2aba6d3-23cb-4eba-9b78-6ecb09558ffe
+		summarizeBy: none
+		sourceColumn: ShipMethod
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreditCardApprovalCode
+		dataType: string
+		lineageTag: f47fe546-e992-4a09-a0e8-28734c54167e
+		summarizeBy: none
+		sourceColumn: CreditCardApprovalCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubTotal
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: c9eb445b-c444-4183-82de-4e1dfe8e8c31
+		summarizeBy: sum
+		sourceColumn: SubTotal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column TaxAmt
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 1d8ca2ea-0253-48e4-b67a-6b1179d71f01
+		summarizeBy: sum
+		sourceColumn: TaxAmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column Freight
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: d87ae732-ae09-4951-aff9-0e0847d689cd
+		summarizeBy: sum
+		sourceColumn: Freight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column TotalDue
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: d18ab948-fa16-45b4-aa70-81f3088913a2
+		summarizeBy: sum
+		sourceColumn: TotalDue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column Comment
+		dataType: string
+		lineageTag: f23a7226-cfd6-4975-bc35-3476cf3ef874
+		summarizeBy: none
+		sourceColumn: Comment
+
+		annotation SummarizationSetBy = Automatic
+
+	column rowguid
+		dataType: string
+		lineageTag: 775ff085-5aa4-46ee-9a8c-fc33af1e5140
+		summarizeBy: none
+		sourceColumn: rowguid
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: dedd337c-f469-4dde-a262-2c9451284cc5
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: ce550bcd-386d-44c4-af1f-12fc2bb45e93
+			defaultHierarchy: LocalDateTable_49c54779-e0d1-4273-8198-c9286c9ff58a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'SalesLT SalesOrderHeader' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("srv-dev-cicd.database.windows.net", "sqldb-dev-cicd"),
+				    SalesLT_SalesOrderHeader = Source{[Schema="SalesLT",Item="SalesOrderHeader"]}[Data]
+				in
+				    SalesLT_SalesOrderHeader
+
+	annotation PBI_ResultType = Table
+

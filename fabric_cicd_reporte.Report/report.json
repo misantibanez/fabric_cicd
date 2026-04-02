@@ -1,0 +1,51 @@
+{
+  "config": "{\"version\":\"5.70\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY26SU02\",\"version\":{\"visual\":\"2.6.0\",\"report\":\"3.1.0\",\"page\":\"2.3.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY26SU02",
+            "path": "BaseThemes/CY26SU02.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "f3f8d6486f14c08ecf32",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1003f91c897b8cb030cc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":119.28994082840238,\"y\":124.97041420118344,\"z\":0,\"width\":405.207100591716,\"height\":433.6094674556213,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}],\"Category\":[{\"queryRef\":\"SalesLT Product.Color\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT Product\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"Color\"},\"Name\":\"SalesLT Product.Color\",\"NativeReferenceName\":\"Color\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 433.61,
+          "width": 405.21,
+          "x": 119.29,
+          "y": 124.97,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"1c8766796fd18d417d37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":662.7218934911243,\"y\":244.2603550295858,\"z\":1,\"width\":503.6686390532545,\"height\":195.02958579881658,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"SalesLT Customer.SalesPerson\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"SalesLT Customer\",\"Type\":0},{\"Name\":\"s1\",\"Entity\":\"SalesLT SalesOrderHeader\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"SalesPerson\"},\"Name\":\"SalesLT Customer.SalesPerson\",\"NativeReferenceName\":\"SalesPerson\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0},\"Name\":\"Sum(SalesLT SalesOrderHeader.TotalDue)\",\"NativeReferenceName\":\"Sum of TotalDue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s1\"}},\"Property\":\"TotalDue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 195.03,
+          "width": 503.67,
+          "x": 662.72,
+          "y": 244.26,
+          "z": 1.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

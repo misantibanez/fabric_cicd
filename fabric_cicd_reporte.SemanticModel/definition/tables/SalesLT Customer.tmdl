@@ -1,0 +1,142 @@
+table 'SalesLT Customer'
+	lineageTag: 620785b3-0a4c-482d-ab77-1b5ac61e118b
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: e26018e7-e986-43ab-a80f-d55acbc416b6
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column NameStyle
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a342e96a-1417-4074-aba6-01eb26a0a41a
+		summarizeBy: none
+		sourceColumn: NameStyle
+
+		annotation SummarizationSetBy = Automatic
+
+	column Title
+		dataType: string
+		lineageTag: 5d3580f2-e0cd-419b-a131-4367c83e9a52
+		summarizeBy: none
+		sourceColumn: Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column FirstName
+		dataType: string
+		lineageTag: 1edd1e57-cbd1-46fb-b01a-895fcba17172
+		summarizeBy: none
+		sourceColumn: FirstName
+
+		annotation SummarizationSetBy = Automatic
+
+	column MiddleName
+		dataType: string
+		lineageTag: 43f12786-0c8f-4b2c-9515-d7cf49fa7619
+		summarizeBy: none
+		sourceColumn: MiddleName
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastName
+		dataType: string
+		lineageTag: 94099933-6cb6-4f1a-86a4-e41f67d52cc5
+		summarizeBy: none
+		sourceColumn: LastName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Suffix
+		dataType: string
+		lineageTag: 26dcb42e-0198-48e5-b492-0efecf9a7956
+		summarizeBy: none
+		sourceColumn: Suffix
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyName
+		dataType: string
+		lineageTag: cea3828f-858e-47ee-932e-5e290404943d
+		summarizeBy: none
+		sourceColumn: CompanyName
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesPerson
+		dataType: string
+		lineageTag: 4759257b-4601-47d3-be2a-82f104f46a00
+		summarizeBy: none
+		sourceColumn: SalesPerson
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmailAddress
+		dataType: string
+		lineageTag: 825db586-8b7d-424f-81ed-ec5a6853bae4
+		summarizeBy: none
+		sourceColumn: EmailAddress
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phone
+		dataType: string
+		lineageTag: 1f0afb12-70dc-4f80-9c23-6619d8a8e6ad
+		summarizeBy: none
+		sourceColumn: Phone
+
+		annotation SummarizationSetBy = Automatic
+
+	column PasswordHash
+		dataType: string
+		lineageTag: 6498e434-4669-404e-9b8f-823389bb0e6b
+		summarizeBy: none
+		sourceColumn: PasswordHash
+
+		annotation SummarizationSetBy = Automatic
+
+	column PasswordSalt
+		dataType: string
+		lineageTag: 2f1a1608-245c-472c-b402-7c282ff13ec6
+		summarizeBy: none
+		sourceColumn: PasswordSalt
+
+		annotation SummarizationSetBy = Automatic
+
+	column rowguid
+		dataType: string
+		lineageTag: d31cfcce-681d-43dc-9bf8-5cad23323fd9
+		summarizeBy: none
+		sourceColumn: rowguid
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cb682ae3-3e02-4836-8ef7-5a632a332195
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: ee129398-0905-464e-8f8e-54f335420be6
+			defaultHierarchy: LocalDateTable_d3bd0b75-7663-44b5-a986-0c259dce7540.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'SalesLT Customer' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("srv-dev-cicd.database.windows.net", "sqldb-dev-cicd"),
+				    SalesLT_Customer = Source{[Schema="SalesLT",Item="Customer"]}[Data]
+				in
+				    SalesLT_Customer
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,177 @@
+table 'SalesLT Product'
+	lineageTag: 00020e93-e5ee-4e3b-934c-4eb0b7f518d9
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: 400ab519-1ea5-4e4d-aa87-64930cb3ddce
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 5ca738ee-ddf1-4973-935e-274cfef6406f
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductNumber
+		dataType: string
+		lineageTag: 03cbe096-0bfc-497d-b166-3cf737742580
+		summarizeBy: none
+		sourceColumn: ProductNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column Color
+		dataType: string
+		lineageTag: 24bbd04d-f21d-450a-b669-8afe74e21f4d
+		summarizeBy: none
+		sourceColumn: Color
+
+		annotation SummarizationSetBy = Automatic
+
+	column StandardCost
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: ff85fcc6-1e8b-4ef8-a2fa-86aafcb696f3
+		summarizeBy: sum
+		sourceColumn: StandardCost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column ListPrice
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 3805217e-d552-4f9e-a60a-4206a4c592ea
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column Size
+		dataType: string
+		lineageTag: cbe60399-c5d7-4c8f-b49e-490bdbb33aa1
+		summarizeBy: none
+		sourceColumn: Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weight
+		dataType: double
+		lineageTag: ebdc6c86-44c0-45b1-a96f-bceb6dca52de
+		summarizeBy: sum
+		sourceColumn: Weight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ProductCategoryID
+		dataType: int64
+		formatString: 0
+		lineageTag: 94afb412-5daf-439d-8b47-d5bd32e82a68
+		summarizeBy: count
+		sourceColumn: ProductCategoryID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductModelID
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a7e9a37-7684-4832-94ea-50377d9a8c11
+		summarizeBy: count
+		sourceColumn: ProductModelID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SellStartDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: eb977b69-6ce0-48ca-91f6-d59d8a0ea3ea
+		summarizeBy: none
+		sourceColumn: SellStartDate
+
+		variation Variation
+			isDefault
+			relationship: ee6c3b71-d566-4eb0-a27d-6bafa733b474
+			defaultHierarchy: LocalDateTable_a2dc5565-3492-4220-bc79-b1b01f7cba4d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column SellEndDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: fd28cc4a-e2c1-430f-98f7-f3d7979d5fab
+		summarizeBy: none
+		sourceColumn: SellEndDate
+
+		variation Variation
+			isDefault
+			relationship: 4aebf34c-c9a6-44eb-b680-85ec1c8a1777
+			defaultHierarchy: LocalDateTable_97889ec7-7ac2-42d9-8f9f-a5be9677c9fb.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiscontinuedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 64edbcf9-f7da-46f3-ad39-dbfe49ebd3e1
+		summarizeBy: none
+		sourceColumn: DiscontinuedDate
+
+		variation Variation
+			isDefault
+			relationship: 089fd7c3-c2d4-4ddd-ae6b-232c7a52d202
+			defaultHierarchy: LocalDateTable_f52d0af4-f4a2-454f-8dca-54264c44a0c1.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ThumbnailPhotoFileName
+		dataType: string
+		lineageTag: f0acc9a7-f5f9-46b3-8918-5cf4c32b9e91
+		summarizeBy: none
+		sourceColumn: ThumbnailPhotoFileName
+
+		annotation SummarizationSetBy = Automatic
+
+	column rowguid
+		dataType: string
+		lineageTag: 3dbbe8ff-4b1a-4eb8-b133-f4ffcf5e1f6b
+		summarizeBy: none
+		sourceColumn: rowguid
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 09bcc766-b1d2-48e5-a1c5-fddfac4dd2d0
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: 03b07c67-adfa-4636-bc45-c971a728f673
+			defaultHierarchy: LocalDateTable_6ff08b95-7792-4622-97df-15f0d73b61bd.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'SalesLT Product' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("srv-dev-cicd.database.windows.net", "sqldb-dev-cicd"),
+				    SalesLT_Product = Source{[Schema="SalesLT",Item="Product"]}[Data]
+				in
+				    SalesLT_Product
+
+	annotation PBI_ResultType = Table
+

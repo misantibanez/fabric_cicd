@@ -1,0 +1,70 @@
+relationship ee129398-0905-464e-8f8e-54f335420be6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT Customer'.ModifiedDate
+	toColumn: LocalDateTable_d3bd0b75-7663-44b5-a986-0c259dce7540.Date
+
+relationship ee6c3b71-d566-4eb0-a27d-6bafa733b474
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT Product'.SellStartDate
+	toColumn: LocalDateTable_a2dc5565-3492-4220-bc79-b1b01f7cba4d.Date
+
+relationship 4aebf34c-c9a6-44eb-b680-85ec1c8a1777
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT Product'.SellEndDate
+	toColumn: LocalDateTable_97889ec7-7ac2-42d9-8f9f-a5be9677c9fb.Date
+
+relationship 089fd7c3-c2d4-4ddd-ae6b-232c7a52d202
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT Product'.DiscontinuedDate
+	toColumn: LocalDateTable_f52d0af4-f4a2-454f-8dca-54264c44a0c1.Date
+
+relationship 03b07c67-adfa-4636-bc45-c971a728f673
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT Product'.ModifiedDate
+	toColumn: LocalDateTable_6ff08b95-7792-4622-97df-15f0d73b61bd.Date
+
+relationship 6007516f-9603-4f55-ba06-416d13e875ca
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT SalesOrderDetail'.ModifiedDate
+	toColumn: LocalDateTable_f397cfb7-921c-4fb2-a51e-cd39672036d8.Date
+
+relationship feefdd86-81df-42a9-bdcc-82706a086972
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT SalesOrderHeader'.OrderDate
+	toColumn: LocalDateTable_7d62d8ef-215d-4f53-9748-c97453d6dcc9.Date
+
+relationship dc93b058-9cea-4dde-8233-399e4ebef2fc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT SalesOrderHeader'.DueDate
+	toColumn: LocalDateTable_ff61db3c-423c-49bd-a03f-cc8b3156bae2.Date
+
+relationship 4e411cbc-48da-4ec8-9093-4f028fcb7593
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT SalesOrderHeader'.ShipDate
+	toColumn: LocalDateTable_71cd4c52-7da1-470b-a7ad-43cc17a56f12.Date
+
+relationship ce550bcd-386d-44c4-af1f-12fc2bb45e93
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'SalesLT SalesOrderHeader'.ModifiedDate
+	toColumn: LocalDateTable_49c54779-e0d1-4273-8198-c9286c9ff58a.Date
+
+relationship e402bd3c-ca1d-4959-b582-fed09803e6e5
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'SalesLT SalesOrderHeader'.CustomerID
+	toColumn: 'SalesLT Customer'.CustomerID
+
+	annotation PBI_IsFromSource = FS
+
+relationship 776846fd-2f7f-4dfd-8bc0-a9039e18728c
+	fromColumn: 'SalesLT SalesOrderDetail'.ProductID
+	toColumn: 'SalesLT Product'.ProductID
+
+	annotation PBI_IsFromSource = FS
+
+relationship dba87f00-38f8-4de4-83a9-2bfebd61ef42
+	fromColumn: 'SalesLT SalesOrderDetail'.SalesOrderID
+	toColumn: 'SalesLT SalesOrderHeader'.SalesOrderID
+
+	annotation PBI_IsFromSource = FS
+

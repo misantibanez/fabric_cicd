@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["SalesLT Customer","SalesLT Product","SalesLT SalesOrderDetail","SalesLT SalesOrderHeader"]
+
+ref table 'SalesLT Customer'
+ref table DateTableTemplate_7facf78a-eda7-4e48-af58-f6f15d26e22d
+ref table LocalDateTable_d3bd0b75-7663-44b5-a986-0c259dce7540
+ref table 'SalesLT Product'
+ref table LocalDateTable_a2dc5565-3492-4220-bc79-b1b01f7cba4d
+ref table LocalDateTable_97889ec7-7ac2-42d9-8f9f-a5be9677c9fb
+ref table LocalDateTable_f52d0af4-f4a2-454f-8dca-54264c44a0c1
+ref table LocalDateTable_6ff08b95-7792-4622-97df-15f0d73b61bd
+ref table 'SalesLT SalesOrderDetail'
+ref table LocalDateTable_f397cfb7-921c-4fb2-a51e-cd39672036d8
+ref table 'SalesLT SalesOrderHeader'
+ref table LocalDateTable_7d62d8ef-215d-4f53-9748-c97453d6dcc9
+ref table LocalDateTable_ff61db3c-423c-49bd-a03f-cc8b3156bae2
+ref table LocalDateTable_71cd4c52-7da1-470b-a7ad-43cc17a56f12
+ref table LocalDateTable_49c54779-e0d1-4273-8198-c9286c9ff58a
+
+ref cultureInfo en-US
+
